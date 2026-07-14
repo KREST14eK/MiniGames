@@ -1,0 +1,65 @@
+body {
+    margin: 0%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #deffd7, hsl(61, 100%, 88%));
+    font-family: Tahoma
+}
+
+main {
+    text-align: center;
+    background: linear-gradient(to bottom, #d7fffc, hsl(249, 100%, 88%));
+    padding: 50px;
+    border-radius: 15px;
+    font-family: Tahoma
+}
+
+header {
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    background: linear-gradient(to left, #deffd7, hsl(61, 100%, 88%));
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    font-family: Tahoma
+}
+
+.button {
+    font-size: 20px;
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background: linear-gradient(to left, #d7fffc, hsl(249, 100%, 88%));
+    color: black;
+    cursor: pointer;
+    font-family: Tahoma
+}
+
+.coin {
+    font-size: 100px;
+    display: inline-block
+}
+
+.coin.flip {
+    animation: spin 1s
+}
+
+@keyframes spin {
+    0% {
+        transform: rotateY(0deg)
+    }
+
+    50% {
+        transform: rotateY(720deg) scale(1.2)
+    }
+
+    100% {
+        transform: rotateY(1440deg)
+    }
+}
