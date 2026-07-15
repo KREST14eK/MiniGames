@@ -1,25 +1,34 @@
 <!DOCTYPE html>
-<html>
-    <html lang="ru">
+<html lang="ru">
 <head>
     <meta charset = "UTF-8">
-    <title>Орел или решка?</title>
+    <title>MiniGames</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <h1>Орел или Решка</h1>
+        <h1>MiniGames</h1>
+        <p>Добро пожаловать в мир мини-игр!</p>
     </header>
 
     <main>
-        <div id="coin" class="coin">🪙</div>
+        <section class="game">
+            <div class="game-card">
+                <img src="assets/reaction.png" alt="Реакция">
+                <h2>Реакция</h2>
+                <p>Проверьте свою реакцию в этой увлекательной игре!</p>
+                <a href="games/reaction.html" class="game-card-button">Играть</a>
+            </div>
 
-        <p id="itog">Нажми кнопку "Бросить!"</p>
-        
-        <button class="button" onclick='flip()'>Бросить!</button>
+            <div class="game-card">
+                <img src="assets/coin.png" alt="Орел или решка">
+                <h2>Орел или решка</h2>
+                <p>Испытайте удачу в этой классической игре!</p>
+                <a href="games/coin.html" class="game-card-button">Играть</a>
+            </div>
+        </section>
     </main>
-
-    <script src='script.js'></script>
+<script src="script.js"></script>
 </body>
 </html>
